@@ -70,6 +70,10 @@ description: "Yuhan Wang is a Ph.D. candidate in Agricultural and Applied Econom
       <p><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
     </div>
     <div class="contact-item">
+      <p class="contact-label">Website</p>
+      <p><a href="{{ site.url }}">{{ site.url | remove: "https://" }}</a></p>
+    </div>
+    <div class="contact-item">
       <p class="contact-label">Office</p>
       <p>
         {{ site.author.office }}<br>

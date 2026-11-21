@@ -43,5 +43,5 @@ Environmental and Resource Economics, Applied Econometrics.
 - Deborah and David Penn Ag and Applied Economics Graduate Student Fund, 2025.
 - Barbara Forrest Student Award, 2024.
 - UW-Madison Graduate School Conference Presentation Award, 2022.
-- First Prize, National Mathematics Competition, 2015.
-- First Prize, National Chemistry Competition, 2015.
+- First Prize, Chinese Mathematical Olympiad, 2015.
+- First Prize, Chinese Chemistry Olympiad, 2015.
